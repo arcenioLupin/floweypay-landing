@@ -1,26 +1,159 @@
+@config "../../tailwind.config.ts";
 @import "tailwindcss";
 
+/* =========================
+   FloweyPay — Brand Tokens
+========================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --flowey-primary: #2563eb;
+  --flowey-secondary: #0ea5e9;
+  --flowey-success: #22c55e;
+  --flowey-warning: #f97316;
+  --flowey-error: #ef4444;
+
+  --flowey-bg: #f9fafb;
+  --flowey-surface: #ffffff;
+  --flowey-border: #e5e7eb;
+
+  --flowey-text: #111827;
+  --flowey-muted: #6b7280;
+
+  --background: var(--flowey-bg);
+  --foreground: var(--flowey-text);
 }
 
+/* Tailwind v4 theme tokens */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  --color-flowey-primary: var(--flowey-primary);
+  --color-flowey-secondary: var(--flowey-secondary);
+  --color-flowey-success: var(--flowey-success);
+  --color-flowey-warning: var(--flowey-warning);
+  --color-flowey-error: var(--flowey-error);
+
+  --color-flowey-bg: var(--flowey-bg);
+  --color-flowey-surface: var(--flowey-surface);
+  --color-flowey-border: var(--flowey-border);
+
+  --color-flowey-text: var(--flowey-text);
+  --color-flowey-muted: var(--flowey-muted);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Base */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system,
+      "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+
+    /* Escala tipo Mollie: 18px mobile / 21px desktop */
+    @apply antialiased text-[18px] md:text-[21px] leading-relaxed;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* Layout helpers */
+  .container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Typography */
+  .kicker {
+    @apply text-xs font-semibold uppercase tracking-wide;
+    color: var(--flowey-secondary);
+  }
+
+  .section-title {
+    @apply font-semibold tracking-tight;
+    font-size: clamp(1.75rem, 2.4vw, 2.5rem); /* ~28px -> 40px */
+    line-height: 1.15;
+  }
+
+  .section-lead {
+    font-size: 1.3125rem; /* 21px */
+    line-height: 1.6;
+    color: var(--flowey-muted);
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl px-6 py-3.5 text-sm font-semibold text-white transition;
+    background: var(--flowey-primary);
+  }
+  .btn-primary:hover {
+    filter: brightness(0.95);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl px-6 py-3.5 text-sm font-semibold transition;
+    background: var(--flowey-surface);
+    border: 1px solid var(--flowey-border);
+    color: var(--flowey-text);
+  }
+  .btn-secondary:hover {
+    background: color-mix(in srgb, var(--flowey-surface) 92%, #000 8%);
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-medium;
+    background: var(--flowey-surface);
+    border: 1px solid var(--flowey-border);
+    color: var(--flowey-muted);
+  }
+
+  /* Cards */
+  .card {
+    @apply rounded-2xl p-7 transition-all duration-200;
+    background: var(--flowey-surface);
+    border: 1px solid var(--flowey-border);
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px rgba(16, 24, 40, 0.10);
+    border-color: color-mix(in srgb, var(--flowey-primary) 22%, var(--flowey-border));
+  }
+
+  /* ✅ Media dentro de cards (altura fija para evitar “línea” por height 0) */
+  .card-media {
+    @apply relative rounded-2xl border overflow-hidden h-52 md:h-56;
+    border-color: color-mix(in srgb, var(--flowey-border) 80%, var(--flowey-primary) 20%);
+    background:
+      radial-gradient(600px 260px at 15% 20%, rgba(37,99,235,.18), transparent 60%),
+      radial-gradient(520px 240px at 85% 25%, rgba(14,165,233,.16), transparent 55%),
+      linear-gradient(180deg, rgba(255,255,255,.9), rgba(249,250,251,.9));
+  }
+
+  .card-title {
+    font-size: 1.5rem; /* 24px */
+    line-height: 1.25;
+    font-weight: 600;
+    color: var(--flowey-text);
+  }
+
+  .card-text {
+    font-size: 1rem; /* 16px */
+    line-height: 1.6;
+    color: var(--flowey-muted);
+  }
+
+  .link {
+    color: var(--flowey-primary);
+    text-decoration: none;
+  }
+  .link:hover {
+    text-decoration: underline;
+  }
 }
