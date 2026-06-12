@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 export default function HeroSection() {
   return (
     <section id="hero" className="scroll-mt-24 relative overflow-hidden">

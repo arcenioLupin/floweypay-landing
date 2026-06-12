@@ -19,6 +19,7 @@ import crypto from "crypto";
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import sql from "@/lib/db";
+import { sendBetaAccessReadyEmail } from "@/lib/email/sendBetaAccessReadyEmail";
 
 export const metadata: Metadata = {
   title: "Verificación de correo | FloweyPay",
@@ -29,6 +30,8 @@ export const metadata: Metadata = {
 // ---------------------------------------------------------------------------
 
 interface BetaLead {
+  name: string;
+  email: string;
   email_verified: boolean;
   verification_expires_at: Date | null;
 }
@@ -37,7 +40,7 @@ async function findLeadByTokenHash(
   tokenHash: string
 ): Promise<BetaLead | null> {
   const rows = await sql<BetaLead[]>`
-    SELECT email_verified, verification_expires_at
+    SELECT name, email, email_verified, verification_expires_at
     FROM   beta_leads
     WHERE  verification_token_hash = ${tokenHash}
     LIMIT  1
@@ -94,6 +97,16 @@ async function verifyToken(rawToken: string): Promise<VerifyResult> {
   }
 
   await markLeadVerified(tokenHash);
+
+  try {
+    await sendBetaAccessReadyEmail({
+      to: lead.email,
+      name: lead.name,
+    });
+  } catch (err) {
+    console.error("[verify-email] Access-ready email failed:", err);
+  }
+
   return { kind: "success" };
 }
 
@@ -139,10 +152,10 @@ function SuccessView() {
       <h1 style={{ fontSize: "22px", fontWeight: 700, marginBottom: "12px" }}>
         ¡Correo verificado!
       </h1>
-      <p style={{ color: "var(--flowey-muted)", lineHeight: 1.6 }}>
-        Tu acceso beta a FloweyPay ha sido activado. Recibirás más información
-        pronto.
-      </p>
+        <p style={{ color: "var(--flowey-muted)", lineHeight: 1.6 }}>
+          Tu acceso beta a FloweyPay ha sido activado. Revisa tu bandeja de entrada para
+          ingresar a la plataforma.
+        </p>
     </Card>
   );
 }

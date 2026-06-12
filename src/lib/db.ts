@@ -6,7 +6,6 @@ import postgres from "postgres";
 
 declare global {
   // Preserve the connection across hot-reloads in Next.js dev mode.
-  // eslint-disable-next-line no-var
   var _pgClient: ReturnType<typeof postgres> | undefined;
 }
 
