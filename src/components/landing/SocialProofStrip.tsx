@@ -3,13 +3,13 @@ export default function SocialProofStrip() {
     <section className="border-y border-flowey-border bg-flowey-surface">
       <div className="container flex flex-col gap-4 py-7 md:flex-row md:items-center md:justify-between">
         <p className="text-sm font-semibold uppercase tracking-wide text-flowey-muted">
-          Pensado para negocios digitales, equipos que reciben pagos internacionales y comercios que ya aceptan Bitcoin.
+          Diseñado para equipos que quieren cobrar en Bitcoin sin tener que monitorear direcciones manualmente.
         </p>
         <div className="flex flex-wrap gap-2">
-          <span className="badge">Negocios digitales</span>
-          <span className="badge">Pagos internacionales</span>
-          <span className="badge">Comercios BTC</span>
-          <span className="badge">Servicios online</span>
+          <span className="badge">BTC Payment Links</span>
+          <span className="badge">Mempool + Confirmaciones</span>
+          <span className="badge">Emails automáticos</span>
+          <span className="badge">Dashboard centralizado</span>
         </div>
       </div>
     </section>

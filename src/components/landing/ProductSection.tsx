@@ -1,3 +1,4 @@
+import Image from "next/image";
 export default function ProductSection() {
   return (
     <section className="relative overflow-hidden py-16 md:py-20">
@@ -60,48 +61,30 @@ export default function ProductSection() {
         </div>
 
         <div className="rounded-3xl border border-white/10 bg-white/5 p-4 shadow-[0_30px_80px_rgba(0,0,0,.35)] backdrop-blur">
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">
             <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">
-              <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-              <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-              <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
+              <span className="h-2.5 w-2.5 rounded-full bg-red-400/70" />
+              <span className="h-2.5 w-2.5 rounded-full bg-yellow-400/70" />
+              <span className="h-2.5 w-2.5 rounded-full bg-green-400/70" />
               <div className="ml-3 h-3 w-40 rounded bg-white/10" />
             </div>
 
-            <div className="p-4">
-              <div className="grid grid-cols-3 gap-3">
-                <div className="rounded-xl border border-white/10 bg-white/5 p-3">
-                  <div className="h-3 w-16 rounded bg-white/10" />
-                  <div className="mt-3 h-6 w-20 rounded bg-white/15" />
-                </div>
-                <div className="rounded-xl border border-white/10 bg-white/5 p-3">
-                  <div className="h-3 w-20 rounded bg-white/10" />
-                  <div className="mt-3 h-6 w-24 rounded bg-white/15" />
-                </div>
-                <div className="rounded-xl border border-white/10 bg-white/5 p-3">
-                  <div className="h-3 w-14 rounded bg-white/10" />
-                  <div className="mt-3 h-6 w-16 rounded bg-white/15" />
-                </div>
-              </div>
+            <div className="relative h-[360px] bg-gradient-to-br from-white/10 via-white/5 to-transparent p-4">
+              <Image
+                src="/screenshots/dashboard-overview-demo.png"
+                alt="FloweyPay merchant dashboard overview"
+                fill
+                className="object-contain p-5"
+              />
 
-              <div className="mt-4 rounded-2xl border border-white/10 bg-white/5 p-4">
-                <div className="h-3 w-28 rounded bg-white/10" />
-                <div className="mt-3 grid gap-2">
-                  <div className="h-3 w-full rounded bg-white/10" />
-                  <div className="h-3 w-5/6 rounded bg-white/10" />
-                  <div className="h-3 w-2/3 rounded bg-white/10" />
-                </div>
-                <div className="mt-4 h-28 rounded-xl bg-white/10" />
-              </div>
+              <div
+                className="pointer-events-none absolute -inset-24 opacity-50"
+                style={{
+                  background:
+                    "radial-gradient(400px 200px at 40% 30%, rgba(37,99,235,.35), transparent 60%), radial-gradient(380px 180px at 70% 65%, rgba(14,165,233,.25), transparent 60%)",
+                }}
+              />
             </div>
-
-            <div
-              className="pointer-events-none absolute -inset-24 opacity-40"
-              style={{
-                background:
-                  "radial-gradient(400px 200px at 40% 30%, rgba(37,99,235,.35), transparent 60%), radial-gradient(380px 180px at 70% 65%, rgba(14,165,233,.25), transparent 60%)",
-              }}
-            />
           </div>
         </div>
       </div>

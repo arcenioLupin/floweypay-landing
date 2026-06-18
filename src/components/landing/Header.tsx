@@ -12,7 +12,7 @@ export default function Header() {
       { id: "services", label: "Producto" },
       { id: "about", label: "Para quién es" },
       { id: "process", label: "Cómo funciona" },
-      { id: "contact", label: "Contacto" },
+      { id: "contact", label: "Acceso beta" },
     ],
     []
   );

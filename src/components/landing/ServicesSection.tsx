@@ -1,3 +1,4 @@
+import Image from "next/image";
 export default function ServicesSection() {
   return (
     <section id="services" className="scroll-mt-24 py-16 md:py-20">
@@ -9,15 +10,14 @@ export default function ServicesSection() {
 
         <div className="grid gap-6 md:grid-cols-3">
           <div className="card group">
-            <div className="card-media mb-6">
-              <div
-                className="absolute inset-0 transition-transform duration-200 group-hover:scale-[1.03]"
-                style={{
-                  background:
-                    "radial-gradient(300px 160px at 20% 20%, rgba(37,99,235,.22), transparent 60%), radial-gradient(260px 140px at 80% 30%, rgba(14,165,233,.18), transparent 60%)",
-                }}
-              />
-            </div>
+          <div className="card-media relative mb-6 overflow-hidden rounded-2xl border border-flowey-border bg-white">
+            <Image
+              src="/screenshots/payment-link-demo.png"
+              alt="FloweyPay BTC payment link with QR"
+              fill
+              className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+          </div>
             <h3 className="card-title">BTC Payment Links</h3>
             <p className="card-text mt-2">
               Genera enlaces de pago Bitcoin con monto fijo, QR, dirección única y seguimiento automático del estado del pago.
@@ -28,15 +28,14 @@ export default function ServicesSection() {
           </div>
 
           <div className="card group">
-            <div className="card-media mb-6">
-              <div
-                className="absolute inset-0 transition-transform duration-200 group-hover:scale-[1.03]"
-                style={{
-                  background:
-                    "radial-gradient(300px 160px at 20% 25%, rgba(14,165,233,.22), transparent 60%), radial-gradient(260px 140px at 75% 30%, rgba(37,99,235,.14), transparent 60%)",
-                }}
-              />
-            </div>
+          <div className="card-media relative mb-6 overflow-hidden rounded-2xl border border-flowey-border bg-white">
+            <Image
+              src="/screenshots/dashboard-overview-demo.png"
+              alt="FloweyPay payments dashboard"
+              fill
+              className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+          </div>
             <h3 className="card-title">Dashboard y notificaciones</h3>
             <p className="card-text mt-2">
               Visualiza tus pagos, estados, confirmaciones y recibe correos automáticos cuando un cobro sea detectado o confirmado.
@@ -47,15 +46,28 @@ export default function ServicesSection() {
           </div>
 
           <div className="card group">
-            <div className="card-media mb-6">
-              <div
-                className="absolute inset-0 transition-transform duration-200 group-hover:scale-[1.03]"
-                style={{
-                  background:
-                    "radial-gradient(300px 160px at 25% 25%, rgba(34,197,94,.18), transparent 60%), radial-gradient(260px 140px at 75% 30%, rgba(14,165,233,.16), transparent 60%)",
-                }}
-              />
+          <div className="card-media relative mb-6 overflow-hidden rounded-2xl border border-flowey-border bg-gradient-to-br from-flowey-bg via-white to-flowey-bg p-5">
+            <div className="flex h-full flex-col justify-center gap-3 transition-transform duration-300 group-hover:scale-[1.03]">
+              <div className="rounded-xl border border-flowey-border bg-white p-3 shadow-sm">
+                <p className="text-xs font-semibold text-flowey-primary">Landing</p>
+                <p className="mt-1 text-sm text-flowey-muted">Captura y verifica leads</p>
+              </div>
+
+              <div className="mx-auto h-6 w-px bg-flowey-border" />
+
+              <div className="rounded-xl border border-flowey-border bg-white p-3 shadow-sm">
+                <p className="text-xs font-semibold text-flowey-secondary">Email + OTP</p>
+                <p className="mt-1 text-sm text-flowey-muted">Activa acceso automático</p>
+              </div>
+
+              <div className="mx-auto h-6 w-px bg-flowey-border" />
+
+              <div className="rounded-xl border border-flowey-border bg-white p-3 shadow-sm">
+                <p className="text-xs font-semibold text-flowey-success">Dashboard</p>
+                <p className="mt-1 text-sm text-flowey-muted">Usuario listo para operar</p>
+              </div>
             </div>
+          </div>
             <h3 className="card-title">Integraciones y automatización</h3>
             <p className="card-text mt-2">
               Conecta FloweyPay con procesos internos, reportes, conciliación o sistemas existentes cuando tu operación lo requiera.

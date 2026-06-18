@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function HeroSection() {
   return (
     <section id="hero" className="scroll-mt-24 relative overflow-hidden">
@@ -48,23 +50,14 @@ export default function HeroSection() {
 
         {/* Card producto */}
         <div className="card group">
-          <div className="card-media mb-6 md:h-72">
-            <div
-              className="absolute inset-0"
-              style={{
-                background:
-                  "linear-gradient(135deg, rgba(37,99,235,.22), rgba(14,165,233,.18), rgba(34,197,94,.14))",
-              }}
+          <div className="card-media relative mb-6 overflow-hidden rounded-2xl border border-flowey-border bg-white md:h-72">
+            <Image
+              src="/screenshots/payment-link-demo.png"
+              alt="FloweyPay BTC Payment Link"
+              fill
+              className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+              priority
             />
-            <div className="absolute inset-0 opacity-60 transition-transform duration-200 group-hover:scale-[1.03]" />
-            <div className="absolute bottom-4 left-4 right-4 rounded-2xl border border-flowey-border bg-flowey-surface/80 p-4 backdrop-blur">
-              <div className="h-3 w-32 rounded bg-flowey-bg" />
-              <div className="mt-3 grid gap-2">
-                <div className="h-3 w-full rounded bg-flowey-bg" />
-                <div className="h-3 w-5/6 rounded bg-flowey-bg" />
-                <div className="h-3 w-2/3 rounded bg-flowey-bg" />
-              </div>
-            </div>
           </div>
 
           <div className="flex items-start justify-between gap-3">

@@ -7,9 +7,11 @@ export default function ContactSection() {
         <div className="space-y-4">
           <p className="kicker">Acceso beta</p>
           <h2 className="section-title">¿Quieres probar FloweyPay con tu negocio?</h2>
-          <p className="section-lead max-w-xl">
-            Estamos abriendo acceso progresivo para negocios digitales, equipos con pagos internacionales y comercios que ya aceptan Bitcoin.
-          </p>
+            <p className="section-lead max-w-xl">
+              Estamos abriendo acceso progresivo para negocios digitales y equipos que
+              quieren recibir pagos en Bitcoin con links de pago, monitoreo automático y
+              notificaciones.
+            </p>
 
           <div className="space-y-2">
             <p className="flex items-center gap-2">
@@ -36,16 +38,17 @@ export default function ContactSection() {
             </p>
 
             <p className="text-flowey-muted">
-              Respondemos normalmente en menos de 24 horas.
+              Después de verificar tu correo recibirás el acceso para iniciar sesión con OTP.
             </p>
           </div>
         </div>
 
         <div className="card">
           <h3 className="card-title">Solicitar acceso beta</h3>
-          <p className="mt-1 text-[15px]" style={{ color: "var(--flowey-muted)" }}>
-            Completa el formulario y te contactaremos pronto.
-          </p>
+            <p className="mt-1 text-[15px]" style={{ color: "var(--flowey-muted)" }}>
+              Completa el formulario, verifica tu correo y recibe el enlace para ingresar a
+              FloweyPay.
+            </p>
           <div className="mt-5">
             <BetaLeadForm />
           </div>
