@@ -5,6 +5,7 @@ import AboutSection from "@/components/landing/AboutSection";
 import ServicesSection from "@/components/landing/ServicesSection";
 import ProductSection from "@/components/landing/ProductSection";
 import ProcessSection from "@/components/landing/ProcessSection";
+import FAQSection from "@/components/landing/FAQSection";
 import ContactSection from "@/components/landing/ContactSection";
 import Footer from "@/components/landing/Footer";
 
@@ -25,6 +26,8 @@ export default function Home() {
       <ProductSection />
 
       <ProcessSection />
+
+      <FAQSection />
 
       <ContactSection />
 
