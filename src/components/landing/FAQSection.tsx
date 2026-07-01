@@ -48,7 +48,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section id="faq" className="scroll-mt-24 bg-flowey-surface py-16 md:py-20">
+    <section id="faq" className="scroll-mt-24 bg-flowey-surface py-16 md:py-16">
       <div className="container">
         <div className="mb-10 space-y-4">
           <p className="kicker">Preguntas frecuentes</p>

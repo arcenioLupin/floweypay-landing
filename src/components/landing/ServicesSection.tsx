@@ -1,9 +1,9 @@
 import Image from "next/image";
 export default function ServicesSection() {
   return (
-    <section id="services" className="scroll-mt-24 py-16 md:py-20">
+    <section id="services" className="scroll-mt-24 py-16 md:py-16">
       <div className="container">
-        <div className="mb-8 space-y-4">
+        <div className="mb-10 space-y-4">
           <p className="kicker">Servicios</p>
           <h2 className="section-title">Qué puede hacer FloweyPay por tu negocio.</h2>
         </div>
@@ -15,7 +15,7 @@ export default function ServicesSection() {
               src="/screenshots/payment-link-demo.png"
               alt="FloweyPay BTC payment link with QR"
               fill
-              className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+              className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.03]"
             />
           </div>
             <h3 className="card-title">BTC Payment Links</h3>
@@ -33,7 +33,7 @@ export default function ServicesSection() {
               src="/screenshots/dashboard-overview-demo.png"
               alt="FloweyPay payments dashboard"
               fill
-              className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+              className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.03]"
             />
           </div>
             <h3 className="card-title">Dashboard y notificaciones</h3>
@@ -46,7 +46,7 @@ export default function ServicesSection() {
           </div>
 
           <div className="card group">
-          <div className="card-media relative mb-6 overflow-hidden rounded-2xl border border-flowey-border bg-gradient-to-br from-flowey-bg via-white to-flowey-bg p-5">
+          <div className="card-media relative mb-6 h-auto overflow-hidden rounded-2xl border border-flowey-border bg-gradient-to-br from-flowey-bg via-white to-flowey-bg p-5 md:h-56">
             <div className="flex h-full flex-col justify-center gap-3 transition-transform duration-300 group-hover:scale-[1.03]">
               <div className="rounded-xl border border-flowey-border bg-white p-3 shadow-sm">
                 <p className="text-xs font-semibold text-flowey-primary">Landing</p>

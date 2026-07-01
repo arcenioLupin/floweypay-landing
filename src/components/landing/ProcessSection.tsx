@@ -23,9 +23,9 @@ export default function ProcessSection() {
   ];
 
   return (
-    <section id="process" className="scroll-mt-24 bg-flowey-surface py-16 md:py-20">
+    <section id="process" className="scroll-mt-24 bg-flowey-surface py-16 md:py-16">
       <div className="container">
-        <div className="mb-10 space-y-4">
+        <div className="mb-12 space-y-5">
           <p className="kicker">Cómo funciona</p>
           <h2 className="section-title">
             De link de pago a confirmación on-chain en pocos pasos.
@@ -43,19 +43,19 @@ export default function ProcessSection() {
             {steps.map((step) => (
               <li
                 key={step.n}
-                className={["card relative md:pt-10 !pl-12 md:!pl-7"].join(" ")}
+                className={["card relative pt-5 md:pt-10 !pl-12 md:!pl-7"].join(" ")}
               >
                 <span
                   className={[
                     "absolute rounded-full",
-                    "left-[8px] top-8 h-3 w-3",
+                    "left-[8px] top-6 h-3 w-3",
                     "md:left-6 md:top-5 md:h-3 md:w-3",
                     "bg-flowey-primary ring-4 ring-flowey-surface",
                   ].join(" ")}
                 />
 
                 <p className="text-sm font-semibold text-flowey-primary">{step.n}</p>
-                <p className="mt-3 text-[20px] font-semibold tracking-tight md:text-[22px]">
+                <p className="mt-2 text-[20px] font-semibold tracking-tight md:mt-3 md:text-[22px]">
                   {step.title}
                 </p>
                 <p className="mt-2 text-[16px] text-flowey-muted">{step.desc}</p>

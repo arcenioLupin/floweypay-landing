@@ -11,7 +11,7 @@ export default function HeroSection() {
         }}
       />
 
-      <div className="relative container grid gap-10 py-14 md:grid-cols-2 md:items-center md:py-24">
+      <div className="relative container grid gap-10 py-14 md:grid-cols-2 md:items-center md:py-20">
         {/* Texto */}
         <div className="space-y-6">
           <span className="badge">

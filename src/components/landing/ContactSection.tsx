@@ -2,7 +2,7 @@ import BetaLeadForm from "@/components/landing/BetaLeadForm";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="scroll-mt-24 py-16 md:py-20">
+    <section id="contact" className="scroll-mt-24 py-16 md:py-16">
       <div className="container grid gap-8 md:grid-cols-[1.2fr,1fr] md:items-start">
         <div className="space-y-4">
           <p className="kicker">Acceso beta</p>
@@ -43,7 +43,7 @@ export default function ContactSection() {
           </div>
         </div>
 
-        <div className="card">
+        <div className="card md:p-8">
           <h3 className="card-title">Solicitar acceso beta</h3>
             <p className="mt-1 text-[15px]" style={{ color: "var(--flowey-muted)" }}>
               Completa el formulario, verifica tu correo y recibe el enlace para ingresar a

@@ -1,6 +1,6 @@
 export default function AboutSection() {
   return (
-    <section id="about" className="scroll-mt-24 py-16 md:py-20">
+    <section id="about" className="scroll-mt-24 py-16 md:py-16">
       <div className="container space-y-4">
         <p className="kicker">Para quién es</p>
 

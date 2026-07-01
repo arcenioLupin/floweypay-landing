@@ -1,7 +1,7 @@
 import Image from "next/image";
 export default function ProductSection() {
   return (
-    <section className="relative overflow-hidden py-16 md:py-20">
+    <section className="relative overflow-hidden py-16 md:py-16">
       <div className="absolute inset-0 bg-[#0B1220]" />
       <div
         className="pointer-events-none absolute inset-0 opacity-80"
